@@ -1,0 +1,7 @@
+﻿task,severity,count
+PHQ,0-4,436
+PHQ,5-9,581
+PHQ,>=10,258
+GAD,0-4,883
+GAD,5-9,256
+GAD,>=10,136
